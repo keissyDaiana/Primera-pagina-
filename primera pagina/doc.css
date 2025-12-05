@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: burlywood;
+    color: black;
+    line-height: 1.5;
+}
+
+header{
+    background: black;
+    color: beige;
+    padding: 20px;
+}
+header h1{
+     margin-bottom: 10px;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+section{
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td{
+    border: 1px rgb(98, 100, 110);
+}
+
+th{
+    background: darkgray;
+    color: white;
+}
+
+td{
+   padding: 8px;
+}
+input, textarea, select, button{
+    padding: 8px;
+    border: 1px rgb(119, 111, 111);
+    border-radius: 5px;
+}
+
+button{
+    cursor: pointer;
+    background: black;
+    color: white;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background: rgb(51, 45, 45);
+    color: white;
+    margin-top: 40px;
+}
